@@ -1,25 +1,25 @@
 {
-  "rot": 130,
-  "updated": "2026-12-06T04:42:23.457Z",
+  "rot": 131,
+  "updated": "2026-12-06T14:49:59.863Z",
   "featured": [
-    "neon-flap",
     "fruit-fury",
-    "2048"
+    "2048",
+    "neon-flap"
   ],
   "deal": {
-    "item": "boost-shield",
-    "name": "SHIELD",
-    "pct": 10
+    "item": "boost-slow",
+    "name": "SLOW MOTION",
+    "pct": 15
   },
-  "challenge": "2048",
+  "challenge": "neon-flap",
   "botBoost": [
-    1,
-    1.23,
-    1.46,
-    1.69,
-    1.82,
-    1.05,
-    1.28,
-    1.41
+    1.27,
+    1.4,
+    1.63,
+    1.86,
+    1.09,
+    1.22,
+    1.45,
+    1.68
   ]
 }
