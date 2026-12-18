@@ -1,25 +1,25 @@
 {
-  "rot": 151,
-  "updated": "2026-12-17T21:35:57.630Z",
+  "rot": 152,
+  "updated": "2026-12-18T03:01:36.064Z",
   "featured": [
-    "neon-flap",
     "fruit-fury",
-    "2048"
+    "2048",
+    "neon-flap"
   ],
   "deal": {
-    "item": "fx-rainbow",
-    "name": "RAINBOW",
-    "pct": 15
+    "item": "fx-stars",
+    "name": "STARBURST",
+    "pct": 20
   },
-  "challenge": "neon-flap",
+  "challenge": "2048",
   "botBoost": [
-    1.27,
-    1.4,
-    1.63,
-    1.86,
-    1.09,
-    1.22,
-    1.45,
-    1.68
+    1.44,
+    1.67,
+    1.8,
+    1.03,
+    1.26,
+    1.49,
+    1.62,
+    1.85
   ]
 }
