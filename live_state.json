@@ -1,25 +1,25 @@
 {
-  "rot": 170,
-  "updated": "2026-12-23T03:54:56.235Z",
+  "rot": 171,
+  "updated": "2026-12-23T12:50:17.457Z",
   "featured": [
-    "fruit-fury",
     "2048",
-    "neon-flap"
+    "neon-flap",
+    "fruit-fury"
   ],
   "deal": {
-    "item": "skin-gold",
-    "name": "GOLD LEGEND",
-    "pct": 10
+    "item": "veh-falcon",
+    "name": "FALCON X",
+    "pct": 15
   },
-  "challenge": "2048",
+  "challenge": "neon-flap",
   "botBoost": [
-    1,
-    1.23,
-    1.46,
-    1.69,
-    1.82,
-    1.05,
-    1.28,
-    1.41
+    1.27,
+    1.4,
+    1.63,
+    1.86,
+    1.09,
+    1.22,
+    1.45,
+    1.68
   ]
 }
