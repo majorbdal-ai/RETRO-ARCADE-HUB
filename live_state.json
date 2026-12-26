@@ -1,25 +1,25 @@
 {
-  "rot": 180,
-  "updated": "2026-12-26T12:03:29.378Z",
+  "rot": 181,
+  "updated": "2026-12-26T21:11:03.964Z",
   "featured": [
-    "2048",
     "neon-flap",
-    "fruit-fury"
+    "fruit-fury",
+    "2048"
   ],
   "deal": {
-    "item": "skin-dragon",
-    "name": "DRAGON SKIN",
-    "pct": 10
+    "item": "skin-cyber",
+    "name": "NEON PHANTOM",
+    "pct": 15
   },
-  "challenge": "2048",
+  "challenge": "neon-flap",
   "botBoost": [
-    1,
-    1.23,
-    1.46,
-    1.69,
-    1.82,
-    1.05,
-    1.28,
-    1.41
+    1.27,
+    1.4,
+    1.63,
+    1.86,
+    1.09,
+    1.22,
+    1.45,
+    1.68
   ]
 }
